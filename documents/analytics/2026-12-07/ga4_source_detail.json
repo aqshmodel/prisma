@@ -1,0 +1,138 @@
+[
+  {
+    "source": "google",
+    "medium": "organic",
+    "active_users": 542,
+    "sessions": 650,
+    "page_views": 1099,
+    "avg_engagement_sec": 176.5
+  },
+  {
+    "source": "(direct)",
+    "medium": "(none)",
+    "active_users": 468,
+    "sessions": 508,
+    "page_views": 844,
+    "avg_engagement_sec": 47.1
+  },
+  {
+    "source": "yahoo",
+    "medium": "organic",
+    "active_users": 78,
+    "sessions": 97,
+    "page_views": 131,
+    "avg_engagement_sec": 164.2
+  },
+  {
+    "source": "bing",
+    "medium": "organic",
+    "active_users": 71,
+    "sessions": 81,
+    "page_views": 96,
+    "avg_engagement_sec": 98.3
+  },
+  {
+    "source": "aocr.org",
+    "medium": "referral",
+    "active_users": 54,
+    "sessions": 54,
+    "page_views": 54,
+    "avg_engagement_sec": 4.5
+  },
+  {
+    "source": "chatgpt.com",
+    "medium": "ai-assistant",
+    "active_users": 13,
+    "sessions": 14,
+    "page_views": 39,
+    "avg_engagement_sec": 245.8
+  },
+  {
+    "source": "(not set)",
+    "medium": "(not set)",
+    "active_users": 12,
+    "sessions": 12,
+    "page_views": 0,
+    "avg_engagement_sec": 12.0
+  },
+  {
+    "source": "duckduckgo",
+    "medium": "organic",
+    "active_users": 5,
+    "sessions": 5,
+    "page_views": 5,
+    "avg_engagement_sec": 32.6
+  },
+  {
+    "source": "twitter",
+    "medium": "social",
+    "active_users": 4,
+    "sessions": 5,
+    "page_views": 25,
+    "avg_engagement_sec": 252.8
+  },
+  {
+    "source": "t.co",
+    "medium": "referral",
+    "active_users": 3,
+    "sessions": 3,
+    "page_views": 10,
+    "avg_engagement_sec": 475.0
+  },
+  {
+    "source": "websearch.rakuten.co.jp",
+    "medium": "referral",
+    "active_users": 2,
+    "sessions": 3,
+    "page_views": 4,
+    "avg_engagement_sec": 214.0
+  },
+  {
+    "source": "teams.public.onecdn.static.microsoft",
+    "medium": "referral",
+    "active_users": 1,
+    "sessions": 3,
+    "page_views": 2,
+    "avg_engagement_sec": 118.0
+  },
+  {
+    "source": "service.smt.docomo.ne.jp",
+    "medium": "referral",
+    "active_users": 2,
+    "sessions": 2,
+    "page_views": 2,
+    "avg_engagement_sec": 61.5
+  },
+  {
+    "source": "tiktok.com",
+    "medium": "referral",
+    "active_users": 2,
+    "sessions": 2,
+    "page_views": 2,
+    "avg_engagement_sec": 0.0
+  },
+  {
+    "source": "claude.ai",
+    "medium": "ai-assistant",
+    "active_users": 1,
+    "sessions": 1,
+    "page_views": 1,
+    "avg_engagement_sec": 20.0
+  },
+  {
+    "source": "ecosia.org",
+    "medium": "organic",
+    "active_users": 1,
+    "sessions": 1,
+    "page_views": 2,
+    "avg_engagement_sec": 285.0
+  },
+  {
+    "source": "openai",
+    "medium": "organic",
+    "active_users": 1,
+    "sessions": 1,
+    "page_views": 1,
+    "avg_engagement_sec": 7.0
+  }
+]

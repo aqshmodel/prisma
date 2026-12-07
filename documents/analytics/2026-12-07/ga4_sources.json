@@ -1,0 +1,50 @@
+[
+  {
+    "channel": "Organic Search",
+    "active_users": 699,
+    "sessions": 839,
+    "page_views": 1338,
+    "avg_engagement_sec": 166.4,
+    "conversions": 583
+  },
+  {
+    "channel": "Direct",
+    "active_users": 468,
+    "sessions": 508,
+    "page_views": 844,
+    "avg_engagement_sec": 47.1,
+    "conversions": 179
+  },
+  {
+    "channel": "Referral",
+    "active_users": 57,
+    "sessions": 59,
+    "page_views": 58,
+    "avg_engagement_sec": 8.5,
+    "conversions": 12
+  },
+  {
+    "channel": "AI Assistant",
+    "active_users": 14,
+    "sessions": 15,
+    "page_views": 40,
+    "avg_engagement_sec": 229.7,
+    "conversions": 10
+  },
+  {
+    "channel": "Unassigned",
+    "active_users": 12,
+    "sessions": 12,
+    "page_views": 0,
+    "avg_engagement_sec": 12.0,
+    "conversions": 0
+  },
+  {
+    "channel": "Organic Social",
+    "active_users": 9,
+    "sessions": 10,
+    "page_views": 37,
+    "avg_engagement_sec": 270.7,
+    "conversions": 5
+  }
+]
