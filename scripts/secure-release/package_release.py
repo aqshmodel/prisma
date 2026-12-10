@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Create a manifest-bound artifact without environment files or external links."""
 import argparse
+import subprocess
 import hashlib
 import io
 import json
@@ -83,7 +84,8 @@ def main():
         raise ValueError('GitHub release identity is invalid')
     identity = {'app': args.app, 'repository': args.repository, 'commit': commit, 'run_id': run,
                 'run_attempt': attempt, 'release': release,
-                'runtimes': {'node': '24.22.1', **({'go': '1.27.3'} if args.go else {})}}
+                'runtimes': {'node': subprocess.check_output(['node', '-p', 'process.versions.node'], text=True).strip(),
+                             **({'go': subprocess.check_output(['go', 'env', 'GOVERSION'], text=True).strip().removeprefix('go')} if args.go else {})}}
     package(dict(x.split('=', 1) for x in args.component), args.output, identity,
             dict(x.split('=', 1) for x in args.lockfile))
     with Path(args.output).open('rb') as stream:
