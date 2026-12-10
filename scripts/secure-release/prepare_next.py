@@ -10,3 +10,19 @@ if servers[0].parent != standalone and (standalone/'node_modules').exists():
 shutil.copytree(source/'.next/static', destination/'.next/static', dirs_exist_ok=True)
 if (source/'public').exists(): shutil.copytree(source/'public', destination/'public', dirs_exist_ok=True)
 if (source/'content').exists(): shutil.copytree(source/'content', destination/'content', dirs_exist_ok=True)
+
+# Next.js can trace fast-xml-parser without following the parser's package exports.
+# Ship the complete locked XML dependencies used by the external server package.
+if (destination / 'node_modules/fast-xml-parser').is_dir():
+    xml_dependencies = (
+        '@nodable/entities',
+        'fast-xml-builder',
+        'is-unsafe',
+        'path-expression-matcher',
+        'strnum',
+        'xml-naming',
+    )
+    for name in xml_dependencies:
+        installed = source / 'node_modules' / name
+        staged = destination / 'node_modules' / name
+        shutil.copytree(installed, staged, dirs_exist_ok=True)
