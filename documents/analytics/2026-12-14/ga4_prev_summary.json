@@ -1,0 +1,18 @@
+{
+  "active_users": 1107,
+  "new_users": 1071,
+  "page_views": 1841,
+  "sessions": 1279,
+  "total_engagement_sec": 128911.0,
+  "avg_engagement_per_user_sec": 116.5,
+  "engagement_rate": 0.4762,
+  "bounce_rate": 0.5238,
+  "pages_per_session": 1.44,
+  "conversions": 645,
+  "cvr_per_session": 0.5043,
+  "events": {
+    "read_complete": 610,
+    "click_main_diagnosis": 27,
+    "click_compatibility_diagnosis": 8
+  }
+}
